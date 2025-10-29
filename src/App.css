@@ -1,0 +1,11 @@
+div {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 20px 100px;
+}
+
+.random-btn{
+  color: black;
+}
+
